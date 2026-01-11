@@ -1,0 +1,45 @@
+[ {
+  "id" : "da3eeb53-f0ef-4ee5-acb4-1767a05bc733",
+  "ownerUuid" : "7951e9d5-90dd-4fe1-8d41-64cae8cab00a",
+  "originalUrl" : "https://alinaproject.com",
+  "code" : "AqUZ9Qp9",
+  "createdAt" : "2026-01-11T20:20:08.814017100Z",
+  "expiresAt" : "2026-01-12T20:20:08.814017100Z",
+  "maxClicks" : 10,
+  "clicksUsed" : 1,
+  "status" : "ACTIVE",
+  "exhausted" : false
+}, {
+  "id" : "f48c7a22-3a0e-48ec-8e31-61b17f61726b",
+  "ownerUuid" : "fe7aaa88-ebcc-496a-96e0-1cf0eb425b30",
+  "originalUrl" : "https://alinaproject.com",
+  "code" : "1qmNIDty",
+  "createdAt" : "2026-01-11T17:01:27.736051600Z",
+  "expiresAt" : "2026-01-12T17:01:27.736051600Z",
+  "maxClicks" : 10,
+  "clicksUsed" : 0,
+  "status" : "ACTIVE",
+  "exhausted" : false
+}, {
+  "id" : "a04c84d4-c768-4b4e-b752-b5fb0b276d56",
+  "ownerUuid" : "7602e9d6-2562-4e5f-b3a6-ddf0c4c0a967",
+  "originalUrl" : "https://example.com",
+  "code" : "crRebqyg",
+  "createdAt" : "2026-01-11T17:01:51.875910400Z",
+  "expiresAt" : "2026-01-12T17:01:51.875910400Z",
+  "maxClicks" : 10,
+  "clicksUsed" : 0,
+  "status" : "ACTIVE",
+  "exhausted" : false
+}, {
+  "id" : "07375f7f-362b-496a-bfcd-c2491a8eb98b",
+  "ownerUuid" : "b1439533-8666-4de0-9562-859df9e2decb",
+  "originalUrl" : "https://example.com",
+  "code" : "fUiMY1UQ",
+  "createdAt" : "2026-01-11T19:19:25.777561900Z",
+  "expiresAt" : "2026-01-12T19:19:25.777561900Z",
+  "maxClicks" : 10,
+  "clicksUsed" : 0,
+  "status" : "ACTIVE",
+  "exhausted" : false
+} ]
